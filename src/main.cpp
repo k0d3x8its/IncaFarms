@@ -86,4 +86,43 @@ void loop() {
   if (digitalRead(buttonPin) == LOW) {
     currentState = SHUTDOWN;
   }
+
+  // State machine logic
+  switch (currentState) {
+    case INIT:
+      initSystem();
+      break;
+    case IDLE:
+      idleState();
+      break;
+    case VALVE_ACTIVE:
+      valveActiveState();
+      break;
+    case VALVE_REST:
+      valveRestState();
+      break;
+    case SHUTDOWN:
+      shutdownSystem();
+      break;
+  }
+}
+
+void initSystem() {
+  // Initialize all variables and allow hardware to boot up
+}
+
+void idleState() {
+  // The system sits on an idle state waiting to open the valve
+}
+
+void valveActiveState() {
+  // The valve is open
+}
+
+void valveRestState () {
+  // The valve is closed
+}
+
+void shutdownSystem() {
+  // Turn off system
 }
