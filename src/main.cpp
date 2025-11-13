@@ -20,19 +20,19 @@
 *                      [ ]-|A0            BAT|-[ ] = LiPo                     *
 *                      [ ]-|A1             EN|-[ ]                            *
 *         Input Only = [ ]-|A2           VUSB|-[ ] = VBUS                     *
-*         Input Only = [ ]-|A3            D13|-[ ]                            * 
-*         Input Only = [ ]-|A4            D12|-[ ]                            * 
-*                      [ ]-|A5            D27|-[ ]                            * 
+*         Input Only = [ ]-|A3            D13|-[ ]                            *
+*         Input Only = [ ]-|A4            D12|-[ ]                            *
+*                      [ ]-|A5            D27|-[ ]                            *
 *                SCK = [ ]-|D5            D33|-[ ]                            *
-*               MOSI = [ ]-|D18 Feather   D15|-[ ]                            * 
+*               MOSI = [ ]-|D18 Feather   D15|-[ ]                            *
 *               MISO = [ ]-|D19 Huzzah32  D32|-[ ]                            *
-*                RX--> [ ]-|D16           D14|-[ ]                            * 
-*                TX <--[ ]-|D17           D22|-[ ] = SCL                      * 
-*                      [ ]-|D21           D23|-[ ] = SDA                      * 
-*                           \_______________/                                 *                           
-*                                                                             *                               
+*                RX--> [ ]-|D16           D14|-[ ]                            *
+*                TX <--[ ]-|D17           D22|-[ ] = SCL                      *
+*                      [ ]-|D21           D23|-[ ] = SDA                      *
+*                           \_______________/                                 *
+*                                                                             *
 *******************************************************************************
-    ******************     Feather Huzzah32 Overview      ******************  
+    ******************     Feather Huzzah32 Overview      ******************
 *******************************************************************************
  **** https://learn.adafruit.com/adafruit-huzzah32-esp32-feather/overview ****
 *******************************************************************************
@@ -50,7 +50,7 @@ const int buttonPin = 1;                          // physical push button
 const int moistureSensorPin = A0;                 // pin for moisture sensor
 
 // define threshold and timings
-const int moistureThreshold = 300;                // threshold value
+const int moistureThreshold = 300;               // threshold value
 const unsigned long valveActiveDuration = 60000;  // valve active time in milliseconds
 const unsigned long initDelay = 5000;             // intialization delay in milliseconds
 
@@ -85,5 +85,5 @@ void loop() {
   // Check if the button is pressed for shutdown
   if (digitalRead(buttonPin) == LOW) {
     currentState = SHUTDOWN;
-  } 
+  }
 }
